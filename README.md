@@ -9,11 +9,11 @@
 <p align="center"><strong>Windows 灵动岛番茄钟</strong></p>
 
 <p align="center">
-  <a href="https://github.com/Mooa-sys/TimeCtrl/releases/download/v0.1.0-beta.13/TimeCtrl-0.1.0-beta.13-win-x64-Setup.exe"><strong>下载安装包（138 MB）</strong></a> ·
-  <a href="https://github.com/Mooa-sys/TimeCtrl/releases/tag/v0.1.0-beta.13">更新日志</a> ·
+  <a href="https://github.com/Mooa-sys/TimeCtrl/releases/download/v1.0.0/TimeCtrl-1.0.0-win-x64-Setup.exe"><strong>下载安装包（140 MB）</strong></a> ·
+  <a href="https://github.com/Mooa-sys/TimeCtrl/releases/tag/v1.0.0">更新日志</a> ·
   <a href="https://github.com/Mooa-sys/TimeCtrl/issues">反馈问题</a>
   <br>
-  <sub>v0.1.0-beta.13　·　Windows 10 / 11 x64　·　无需登录 GitHub</sub>
+  <sub>v1.0.0 正式版　·　Windows 10 / 11 x64　·　无需登录 GitHub</sub>
 </p>
 
 ## 产品亮点
@@ -133,13 +133,13 @@ TimeCtrl 把日历、待办和番茄钟放在一起。收起主窗口后，屏�
 
 ## 安装与更新
 
-- **第一次使用**　运行 [Windows x64 安装包](https://github.com/Mooa-sys/TimeCtrl/releases/download/v0.1.0-beta.13/TimeCtrl-0.1.0-beta.13-win-x64-Setup.exe)，从开始菜单打开 **TimeCtrl**。想用示例数据试一试，可以先打开独立的 **TimeCtrl（测试）**。
+- **第一次使用**　运行 [Windows x64 安装包](https://github.com/Mooa-sys/TimeCtrl/releases/download/v1.0.0/TimeCtrl-1.0.0-win-x64-Setup.exe)，在安装向导中选择简体中文或英语。安装完成后，从开始菜单打开 **TimeCtrl**。想用示例数据试一试，可以先打开独立的 **TimeCtrl（测试）**。
 - **升级前**　保存编辑内容，在「设置 → 数据与备份」点击「立即备份」，再到「设置 → 关于 TimeCtrl」检查更新。Beta.1 的两个入口都在「设置 → 系统与数据」。
-- **发现新版**　Beta.13 每 24 小时最多自动检查一次。设置入口出现红点后，可在「关于 TimeCtrl」确认下载，查看进度、速度和预计剩余时间。安装前还会再次确认。
+- **发现新版**　正式版只提示后续正式版，每 24 小时最多自动检查一次。设置入口出现红点后，可在「关于 TimeCtrl」确认下载，查看进度、速度和预计剩余时间。安装前还会再次确认。
 - **下载中断**　可在「关于 TimeCtrl」重试。若仍然失败，从托盘退出 TimeCtrl，再运行本页的安装包。
 
-内测安装包尚未进行代码签名。可下载 [SHA-256 校验文件](https://github.com/Mooa-sys/TimeCtrl/releases/download/v0.1.0-beta.13/TimeCtrl-0.1.0-beta.13-win-x64-Setup.exe.sha256) 核对安装包。
+v1.0.0 安装包尚未进行代码签名。可下载 [SHA-256 校验文件](https://github.com/Mooa-sys/TimeCtrl/releases/download/v1.0.0/TimeCtrl-1.0.0-win-x64-Setup.exe.sha256) 核对安装包。
 
-页面使用示例数据演示功能。首页和番茄钟截图展示新版「浮岛」标志，已发布的 Beta.13 安装包仍使用原标志。
+页面使用示例数据演示功能。v1.0.0 的应用图标、启动画面和系统托盘均已启用「浮岛」标志。
 
 [历次发布](https://github.com/Mooa-sys/TimeCtrl/releases)　·　[下载 Beta.5 操作演示（MP4）](https://github.com/Mooa-sys/TimeCtrl/releases/download/v0.1.0-beta.5/TimeCtrl-Beta.5-Interactions.mp4)　·　[下载 44 秒产品短片（Alpha.46）](https://github.com/Mooa-sys/TimeCtrl/releases/download/v0.1.0-beta.1/TimeCtrl-Demo-1080p.mp4)
